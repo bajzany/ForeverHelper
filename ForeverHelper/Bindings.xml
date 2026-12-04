@@ -1,0 +1,28 @@
+<Bindings>
+  <Binding name="AHADVISOR_SEARCH" header="AHADVISOR">AHAdvisor_Search()</Binding>
+  <Binding name="AHADVISOR_ACTION">AHAdvisor_Main()</Binding>
+  <Binding name="AHADVISOR_PREV">AHAdvisor_Move(-1)</Binding>
+  <Binding name="AHADVISOR_NEXT">AHAdvisor_Move(1)</Binding>
+  <Binding name="AHADVISOR_BACK">AHAdvisor_Back()</Binding>
+  <Binding name="AHADVISOR_TABPREV">AHAdvisor_TabStep(-1)</Binding>
+  <Binding name="AHADVISOR_TABNEXT">AHAdvisor_TabStep(1)</Binding>
+  <Binding name="AHADVISOR_CHART">AHAdvisor_ToggleChart()</Binding>
+  <Binding name="AHADVISOR_MODE">AHAdvisor_ToggleMode()</Binding>
+  <Binding name="AHADVISOR_PRICES">AHAdvisor_Prices()</Binding>
+  <Binding name="QUESTADVISOR_TOGGLE" header="QUESTADVISOR">QuestAdvisor_Toggle()</Binding>
+  <Binding name="QUESTADVISOR_NEXT">QuestAdvisor_Move(1)</Binding>
+  <Binding name="QUESTADVISOR_PREV">QuestAdvisor_Move(-1)</Binding>
+  <Binding name="QUESTADVISOR_MAP">QuestAdvisor_ShowOnMap()</Binding>
+  <Binding name="QUESTADVISOR_SORT">QuestAdvisor_CycleSort()</Binding>
+  <Binding name="QUESTADVISOR_ARROW">QuestAdvisor_ToggleArrow()</Binding>
+  <Binding name="QUESTADVISOR_CLEAR">QuestAdvisor_Clear()</Binding>
+  <Binding name="QUESTADVISOR_MENU">QuestAdvisor_Menu()</Binding>
+  <Binding name="QUESTADVISOR_VOICE">QuestAdvisor_PlayVoice()</Binding>
+  <Binding name="FHPROF_TOGGLE" header="FHPROF">FHProf_Toggle()</Binding>
+  <Binding name="FHPROF_NEXT">FHProf_Move(1)</Binding>
+  <Binding name="FHPROF_PREV">FHProf_Move(-1)</Binding>
+  <Binding name="FHPROF_CRAFT">FHProf_CraftKey()</Binding>
+  <Binding name="CLICK FHBuffButton:LeftButton" header="FHBUFF"></Binding>
+  <Binding name="FHHUB_TOGGLE" header="FHHUB">FHHub_Toggle()</Binding>
+  <Binding name="FHHUB_SCREENSHOT">FHHub_Screenshot()</Binding>
+</Bindings>

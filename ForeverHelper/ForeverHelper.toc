@@ -1,0 +1,30 @@
+## Interface: 16001
+## Title: ForeverHelper
+## Notes: Vlastni pomocnik pro WoW Forever: aukce (AH), questy, profese. Kazdy stisk = jedna akce, nic nebezi samo.
+## Version: 1.0
+## OptionalDeps: Questie, WowfCZ
+## SavedVariables: AHAdvisorDB, QuestAdvisorDB, FHProfDB, FHMailDB, FHBuffDB, FHTravelDB, FHHubDB, FHDungeonDB
+
+Common.lua
+AH\Data.lua
+AH\Core.lua
+Quest\QData.lua
+Quest\Core.lua
+Prof\ofa_R_Alchemy.lua
+Prof\ofa_R_Blacksmithing.lua
+Prof\ofa_R_Cooking.lua
+Prof\ofa_R_Enchanting.lua
+Prof\ofa_R_Engineering.lua
+Prof\ofa_R_FirstAid.lua
+Prof\ofa_R_Leatherworking.lua
+Prof\ofa_R_Tailoring.lua
+Prof\ofa_Trainers.lua
+Prof\ofa_Fees.lua
+Prof\Core.lua
+Mail\Core.lua
+Buff\Core.lua
+Travel\TData.lua
+Travel\Core.lua
+Hub\Core.lua
+Dungeon\DData.lua
+Dungeon\Core.lua
