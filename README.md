@@ -13,7 +13,9 @@ lodě a vzducholodě, buffy. Nastavení: tlačítko u minimapy nebo `/fh`.
 
 Tvoje nastavení a data zůstávají ve `WTF/…/SavedVariables`, aktualizace je nepřepíše.
 
-**Steam Deck:** `aktualizuj_foreverhelper.sh` stáhne nejnovější verzi a nahradí starou (návod na začátku skriptu).
+**Steam Deck – ikona na ploše:** jednou v Desktop mode otevři Konsole a vlož
+`curl -fsSL https://raw.githubusercontent.com/bajzany/ForeverHelper/main/nainstaluj_ikonu.sh | bash` –
+vznikne ikona „Aktualizovat ForeverHelper“; kliknutí (při vypnuté hře) stáhne nejnovější verzi a starou zazálohuje.
 
 Verze = datum vydání v `VERSION.txt`.
 
